@@ -30,7 +30,7 @@ int distance;
 int k; // Servo angle
 
 // Initialize the display object with SPI communication
-Ucglib_ST7735_18x128x160_HWSPI ucg(/cd=/ 9, /cs=/ 10, /reset=/ 8);
+Ucglib_ST7735_18x128x160_HWSPI ucg(/*cd=*/ 9, /*cs=*/ 10, /*reset=*/ 8);
 
 void setup(void)
 {
